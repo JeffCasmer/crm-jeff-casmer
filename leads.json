@@ -13486,7 +13486,25 @@
       "lastModified": "2026-11-30",
       "dateAdded": "2026-11-26",
       "addedAt": "2026-11-26T15:17:30.423Z"
+    },
+    {
+      "id": "mx3ccshisblqictwdt",
+      "name": "Chibuike",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/nwachukwu.chibuike.946226",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": "2026-12-06",
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T14:06:17.910Z"
     }
   ],
-  "lastUpdated": "2026-11-30T14:05:24.349Z"
+  "lastUpdated": "2026-11-30T14:06:17.910Z"
 }
