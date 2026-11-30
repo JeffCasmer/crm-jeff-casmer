@@ -13278,14 +13278,14 @@
       "phone": "",
       "social": "https://www.facebook.com/jseckel1",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-21",
       "nextFollowUp": null,
       "notes": "",
-      "lastModified": "2026-11-04",
+      "lastModified": "2026-11-30",
       "dateAdded": "2026-10-21",
       "addedAt": "2026-10-21T18:42:35.811Z"
     },
@@ -13506,5 +13506,5 @@
       "addedAt": "2026-11-30T14:06:17.910Z"
     }
   ],
-  "lastUpdated": "2026-11-30T14:06:17.910Z"
+  "lastUpdated": "2026-11-30T20:05:38.101Z"
 }
