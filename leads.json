@@ -13630,7 +13630,25 @@
       "lastModified": "2026-12-10",
       "dateAdded": "2026-12-10",
       "addedAt": "2026-12-10T19:34:08.701Z"
+    },
+    {
+      "id": "mxhyk1qucmhh884x8oj",
+      "name": "Mike Nawoyski",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/mike.nawoyski",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": "2026-12-14",
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T19:36:34.518Z"
     }
   ],
-  "lastUpdated": "2026-12-10T19:34:08.701Z"
+  "lastUpdated": "2026-12-10T19:36:34.518Z"
 }
