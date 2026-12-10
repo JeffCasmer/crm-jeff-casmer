@@ -13612,7 +13612,25 @@
       "lastModified": "2026-12-07",
       "dateAdded": "2026-12-07",
       "addedAt": "2026-12-07T14:57:58.757Z"
+    },
+    {
+      "id": "mxhygx8dfw1e6eoc88",
+      "name": "Karol",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/karol.krawczyk.666/",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": "2026-12-13",
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T19:34:08.701Z"
     }
   ],
-  "lastUpdated": "2026-12-10T19:31:21.836Z"
+  "lastUpdated": "2026-12-10T19:34:08.701Z"
 }
