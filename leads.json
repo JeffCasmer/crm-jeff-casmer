@@ -13702,7 +13702,25 @@
       "lastModified": "2026-12-10",
       "dateAdded": "2026-12-10",
       "addedAt": "2026-12-11T04:30:16.268Z"
+    },
+    {
+      "id": "mxihnakzyq86v58720f",
+      "name": "NP",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/ConsmicsNP",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": "2026-12-13",
+      "notes": "",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-11T04:30:58.644Z"
     }
   ],
-  "lastUpdated": "2026-12-11T04:30:16.268Z"
+  "lastUpdated": "2026-12-11T04:30:58.644Z"
 }
