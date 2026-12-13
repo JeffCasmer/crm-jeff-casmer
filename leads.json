@@ -13715,12 +13715,12 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-10",
-      "nextFollowUp": "2026-12-13",
+      "nextFollowUp": null,
       "notes": "",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-13",
       "dateAdded": "2026-12-10",
       "addedAt": "2026-12-11T04:30:58.644Z"
     }
   ],
-  "lastUpdated": "2026-12-13T17:07:21.685Z"
+  "lastUpdated": "2026-12-13T17:07:28.126Z"
 }
