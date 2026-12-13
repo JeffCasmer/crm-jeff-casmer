@@ -13720,7 +13720,25 @@
       "lastModified": "2026-12-13",
       "dateAdded": "2026-12-10",
       "addedAt": "2026-12-11T04:30:58.644Z"
+    },
+    {
+      "id": "mxm5ep2dne8op0ac7yo",
+      "name": "Olaf",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/Ollis.Erfolgswelten",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-13",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-13",
+      "dateAdded": "2026-12-13",
+      "addedAt": "2026-12-13T17:59:26.821Z"
     }
   ],
-  "lastUpdated": "2026-12-13T17:08:40.237Z"
+  "lastUpdated": "2026-12-13T17:59:26.821Z"
 }
