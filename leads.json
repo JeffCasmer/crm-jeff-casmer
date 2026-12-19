@@ -13830,7 +13830,25 @@
       "customerSince": "2026-12-18",
       "dateAdded": "2026-12-18",
       "addedAt": "2026-12-19T01:30:28.251Z"
+    },
+    {
+      "id": "mxtqr0oap154uzz64n",
+      "name": "Greg K",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/profile.php?id=61559931329955",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": "2026-12-25",
+      "notes": "",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-19T01:31:16.906Z"
     }
   ],
-  "lastUpdated": "2026-12-19T01:30:28.251Z"
+  "lastUpdated": "2026-12-19T01:31:16.906Z"
 }
