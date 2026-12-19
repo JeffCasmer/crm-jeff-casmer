@@ -13848,7 +13848,25 @@
       "lastModified": "2026-12-18",
       "dateAdded": "2026-12-18",
       "addedAt": "2026-12-19T01:31:16.906Z"
+    },
+    {
+      "id": "mxtqsup6664r62po6bi",
+      "name": "Jeffery Newsome",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/jeffery.newsom",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": "2026-12-20",
+      "notes": "",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-19T01:32:42.474Z"
     }
   ],
-  "lastUpdated": "2026-12-19T01:31:16.906Z"
+  "lastUpdated": "2026-12-19T01:32:42.474Z"
 }
