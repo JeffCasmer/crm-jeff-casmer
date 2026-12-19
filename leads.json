@@ -13793,7 +13793,25 @@
       "lastModified": "2026-12-18",
       "dateAdded": "2026-12-13",
       "addedAt": "2026-12-13T18:01:43.419Z"
+    },
+    {
+      "id": "mxtqn37750jubwibp5",
+      "name": "Jeff White",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/jeff.white.3762",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": "2026-12-20",
+      "notes": "",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-19T01:28:13.555Z"
     }
   ],
-  "lastUpdated": "2026-12-19T01:27:23.258Z"
+  "lastUpdated": "2026-12-19T01:28:13.555Z"
 }
