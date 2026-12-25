@@ -246,9 +246,9 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-05-27",
-      "nextFollowUp": "2026-12-23",
+      "nextFollowUp": "2026-12-27",
       "notes": "Speaking today at 1pm on phone to close.",
-      "lastModified": "2026-12-21",
+      "lastModified": "2026-12-25",
       "dateAdded": "2026-05-27",
       "addedAt": "2026-05-27T13:51:42.201Z",
       "videoSent": false,
@@ -13941,5 +13941,5 @@
       "addedAt": "2026-12-22T19:34:32.019Z"
     }
   ],
-  "lastUpdated": "2026-12-25T13:20:13.028Z"
+  "lastUpdated": "2026-12-25T13:20:25.579Z"
 }
