@@ -13975,7 +13975,25 @@
       "lastModified": "2026-12-27",
       "dateAdded": "2026-12-27",
       "addedAt": "2026-12-28T00:33:06.688Z"
+    },
+    {
+      "id": "my6jnfdj9gxdrn1alg7",
+      "name": "Albert Pardo",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/albert.pardo.568",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-27",
+      "nextFollowUp": "2026-12-29",
+      "notes": "",
+      "lastModified": "2026-12-27",
+      "dateAdded": "2026-12-27",
+      "addedAt": "2026-12-28T00:33:32.311Z"
     }
   ],
-  "lastUpdated": "2026-12-28T00:33:06.688Z"
+  "lastUpdated": "2026-12-28T00:33:32.312Z"
 }
