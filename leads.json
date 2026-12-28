@@ -13957,7 +13957,25 @@
       "lastModified": "2026-12-27",
       "dateAdded": "2026-12-27",
       "addedAt": "2026-12-28T00:32:38.832Z"
+    },
+    {
+      "id": "my6jmvlsckqcq0yjfhd",
+      "name": "Rob Riege",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/rob.riege.1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-27",
+      "nextFollowUp": "2026-12-29",
+      "notes": "",
+      "lastModified": "2026-12-27",
+      "dateAdded": "2026-12-27",
+      "addedAt": "2026-12-28T00:33:06.688Z"
     }
   ],
-  "lastUpdated": "2026-12-28T00:32:38.832Z"
+  "lastUpdated": "2026-12-28T00:33:06.688Z"
 }
