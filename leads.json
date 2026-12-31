@@ -14029,7 +14029,25 @@
       "lastModified": "2026-12-30",
       "dateAdded": "2026-12-30",
       "addedAt": "2026-12-31T02:36:38.486Z"
+    },
+    {
+      "id": "myaye1asp37tmj5g2u",
+      "name": "Doug",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/doug.dendy",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-30",
+      "nextFollowUp": "2027-01-01",
+      "notes": "",
+      "lastModified": "2026-12-30",
+      "dateAdded": "2026-12-30",
+      "addedAt": "2026-12-31T02:37:13.108Z"
     }
   ],
-  "lastUpdated": "2026-12-31T02:36:38.486Z"
+  "lastUpdated": "2026-12-31T02:37:13.108Z"
 }
