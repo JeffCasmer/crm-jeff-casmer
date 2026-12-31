@@ -14011,7 +14011,25 @@
       "lastModified": "2026-12-30",
       "dateAdded": "2026-12-30",
       "addedAt": "2026-12-31T02:35:34.534Z"
+    },
+    {
+      "id": "myaydal20sm7aqfsa7l",
+      "name": "Ken",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/khang.ka.921",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-30",
+      "nextFollowUp": "2027-01-01",
+      "notes": "",
+      "lastModified": "2026-12-30",
+      "dateAdded": "2026-12-30",
+      "addedAt": "2026-12-31T02:36:38.486Z"
     }
   ],
-  "lastUpdated": "2026-12-31T02:35:34.534Z"
+  "lastUpdated": "2026-12-31T02:36:38.486Z"
 }
