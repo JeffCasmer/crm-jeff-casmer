@@ -14047,7 +14047,25 @@
       "lastModified": "2026-12-30",
       "dateAdded": "2026-12-30",
       "addedAt": "2026-12-31T02:37:13.108Z"
+    },
+    {
+      "id": "myayn4dx2ez1currep",
+      "name": "Ron",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/ron.joe.9277",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-30",
+      "nextFollowUp": "2027-01-01",
+      "notes": "",
+      "lastModified": "2026-12-30",
+      "dateAdded": "2026-12-30",
+      "addedAt": "2026-12-31T02:44:17.013Z"
     }
   ],
-  "lastUpdated": "2026-12-31T02:37:13.108Z"
+  "lastUpdated": "2026-12-31T02:44:17.013Z"
 }
