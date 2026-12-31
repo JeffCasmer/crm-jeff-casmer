@@ -13993,7 +13993,25 @@
       "lastModified": "2026-12-30",
       "dateAdded": "2026-12-27",
       "addedAt": "2026-12-28T00:33:32.311Z"
+    },
+    {
+      "id": "myaybx8l353rz5eruik",
+      "name": "Frank",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/frank.santella.1",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-30",
+      "nextFollowUp": "2027-01-01",
+      "notes": "",
+      "lastModified": "2026-12-30",
+      "dateAdded": "2026-12-30",
+      "addedAt": "2026-12-31T02:35:34.534Z"
     }
   ],
-  "lastUpdated": "2026-12-31T02:34:45.843Z"
+  "lastUpdated": "2026-12-31T02:35:34.534Z"
 }
