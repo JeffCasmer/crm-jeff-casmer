@@ -13675,16 +13675,17 @@
       "phone": "",
       "social": "https://www.facebook.com/bebout",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-10",
       "nextFollowUp": "2026-12-31",
       "notes": "",
-      "lastModified": "2026-12-30",
+      "lastModified": "2027-01-02",
       "dateAdded": "2026-12-10",
-      "addedAt": "2026-12-11T04:29:33.443Z"
+      "addedAt": "2026-12-11T04:29:33.443Z",
+      "customerSince": "2027-01-02"
     },
     {
       "id": "mxihmdvwtyb149jvvbd",
@@ -14068,5 +14069,5 @@
       "addedAt": "2026-12-31T02:44:17.013Z"
     }
   ],
-  "lastUpdated": "2027-01-02T16:58:50.475Z"
+  "lastUpdated": "2027-01-02T16:59:58.803Z"
 }
