@@ -13783,8 +13783,8 @@
       "phone": "",
       "social": "https://www.facebook.com/jeff.cotton.94695",
       "source": "Facebook",
-      "status": "Customer",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-13",
@@ -14068,5 +14068,5 @@
       "addedAt": "2026-12-31T02:44:17.013Z"
     }
   ],
-  "lastUpdated": "2027-01-02T16:58:24.251Z"
+  "lastUpdated": "2027-01-02T16:58:50.475Z"
 }
